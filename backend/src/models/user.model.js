@@ -6,6 +6,8 @@ const userSchema = new mongoose.Schema(
             type: String,
             required: true,
             unique: true,
+            trim: true,
+            lowercase: true,
         },
         fullName: {
             type: String,
@@ -15,12 +17,13 @@ const userSchema = new mongoose.Schema(
             type: String,
             required: true,
             minlength: 6,
+            select: false,
         },
         profilePic: {
             type: String,
             default: "",
         }
-}, { timestamp: true }, 
+}, { timestamps: true }, 
 )
 
 const User = mongoose.model("User", userSchema);
