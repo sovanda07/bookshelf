@@ -20,6 +20,7 @@ export const searchGoogleBooks = async (query, maxResults = 10) => {
                 genre: info.categories || [],
                 description: info.description || "",
                 publishedYear: info.publishedDate ? parseInt(info.publishedData.slice(0, 4)) : undefined,
+                pageCount: info.pageCount || undefined,
             };
         });
     } catch (err) {
