@@ -1,5 +1,5 @@
 import Book from "../models/book.model.js";
-import { searchGoogleBooks } from "../lib/googleBook";
+import { searchGoogleBooks } from "../lib/googleBook.js";
 
 export const getBooks = async (req, res) => {
     try {

@@ -27,6 +27,9 @@ const bookSchema = new mongoose.Schema(
         publishedYear: {
             type: Number,
         },
+        pageCount: {
+            type: Number,
+        },
         externalId: {
             type: String,
             unique: true,
